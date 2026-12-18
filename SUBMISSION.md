@@ -30,7 +30,7 @@ Demo video: https://youtu.be/x9SoWhpZD3o. Install link: https://developer.atlass
 ## Testing instructions (for the judges field)
 1. Open the installation link above and install Ship Signal on a Jira site you administer. No configuration, no external accounts, no API keys.
 2. In any software project that has fix versions (Releases), open the project's "Ship Signal" tab. Pick a version in the dropdown to see its 0-100 score, verdict and the table of checks.
-3. For Rovo: open Rovo chat, choose the "Ship Signal" agent and ask "Is <version> ready to ship?" or "What is blocking <version>?". The same tools are exposed by the Rovo MCP module.
+3. For Rovo: open Rovo chat, choose the "Ship Signal" agent and ask "Is 2.4.0 ready to ship?" or "What is blocking 2.4.0?" (any version name from your project). The same tools are exposed by the Rovo MCP module.
 4. No data is stored and nothing leaves Atlassian. Required scope: read:jira-work only.
 
 ## Bonus prizes to select
