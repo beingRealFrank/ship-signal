@@ -13,6 +13,19 @@ modules:
         - get-release-readiness
         - list-release-blockers
         - list-upcoming-releases
+  rovo:agent:
+    - key: ship-signal-agent
+      name: Ship Signal
+      description: Tells your team whether a Jira release is ready to ship, and shows exactly why.
+      prompt: resource:prompts;agent.txt
+      conversationStarters:
+        - Is our next release ready to ship?
+        - What is blocking version 2.4.0?
+        - Which releases are coming up in my project?
+      actions:
+        - get-release-readiness
+        - list-release-blockers
+        - list-upcoming-releases
   action:
     - key: get-release-readiness
       name: Get release readiness
@@ -69,6 +82,8 @@ modules:
 resources:
   - key: main
     path: src/frontend/index.tsx
+  - key: prompts
+    path: src/prompts
 permissions:
   scopes:
     - read:jira-work
